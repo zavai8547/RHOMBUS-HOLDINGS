@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rhombus | Building businesses. Creating lasting value.</title>
+<meta name="description" content="Rhombus is a parent company focused on business ownership, strategic investments, innovation and long-term growth.">
+<meta property="og:title" content="Rhombus | Building businesses. Creating lasting value.">
+<meta property="og:description" content="Investment and business holding company: ownership, strategic investments, innovation and long-term growth.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1b33">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--navy:#0b1b33;--navy2:#12284a;--bg:#ffffff;--alt:#f4f5f7;--text:#2b2f36;--muted:#5d6572;--gold:#b8955a;--line:#e3e6ea;--on-navy:#f3f5f8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--alt:#0e1b30;--text:#e6e9ee;--muted:#9aa5b5;--line:#1f2f4a;--navy:#060f1d;--navy2:#0e1b30}}
+:root[data-theme="dark"]{--bg:#0a1424;--alt:#0e1b30;--text:#e6e9ee;--muted:#9aa5b5;--line:#1f2f4a;--navy:#060f1d;--navy2:#0e1b30}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.7}
+h1,h2,h3,nav,.btn,label,.eyebrow,button,input,select,textarea{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);border-bottom:1px solid rgba(184,149,90,.3)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;letter-spacing:.32em;font:600 18px "Helvetica Neue",Arial,sans-serif}
+.logo i{width:22px;height:22px;border:2px solid var(--gold);transform:rotate(45deg) scaleX(.7);display:block}
+nav{display:flex;gap:30px}
+nav a{color:var(--on-navy);text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;transition:.25s}
+nav a:hover{color:var(--gold);opacity:1}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:var(--on-navy);padding:130px 0 120px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:50%;width:520px;height:520px;border:1px solid rgba(184,149,90,.35);transform:translateY(-50%) rotate(45deg) scaleX(.7);animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-54%) rotate(45deg) scaleX(.7)}}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 18px}
+h1{font-weight:300;font-size:clamp(34px,5.5vw,60px);line-height:1.12;margin:0 0 22px;max-width:760px;letter-spacing:-.01em}
+.hero p.lead{max-width:600px;font-size:19px;color:#c9d1dd;margin:0 0 38px}
+.btn{display:inline-block;padding:14px 30px;background:var(--gold);color:#0b1b33;text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:#cfae74;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--on-navy);border:1px solid var(--gold);margin-left:12px}
+section{padding:96px 0}
+section.alt{background:var(--alt)}
+h2{font-weight:300;font-size:clamp(28px,3.6vw,40px);margin:0 0 18px;letter-spacing:-.01em}
+h2:after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:18px}
+.intro{max-width:680px;color:var(--muted);font-size:18px}
+.grid{display:grid;gap:28px;margin-top:48px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);padding:34px;transition:.3s}
+.alt .card{background:var(--bg)}
+.card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.num{font:600 13px "Helvetica Neue",Arial,sans-serif;color:var(--gold);letter-spacing:.2em}
+h3{font-weight:500;font-size:20px;margin:10px 0 10px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.tag{display:inline-block;margin:6px 8px 0 0;padding:6px 14px;border:1px solid var(--line);font:13px "Helvetica Neue",Arial,sans-serif;color:var(--muted)}
+.feat{border:1px dashed var(--gold);padding:46px;text-align:center;color:var(--muted);margin-top:48px}
+.feat strong{display:block;color:var(--text);font:500 20px "Helvetica Neue",Arial,sans-serif;margin-bottom:8px}
+.stats{display:flex;gap:48px;flex-wrap:wrap;margin-top:40px}
+.stats b{display:block;font:300 34px "Helvetica Neue",Arial,sans-serif;color:var(--gold)}
+.stats span{font:12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+form{display:grid;gap:16px;margin-top:8px}
+label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{width:100%;padding:13px 14px;margin-top:6px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:15px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:-1px}
+.ok{display:none;padding:14px;border:1px solid var(--gold);color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif}
+footer{background:var(--navy);color:#aab4c4;padding:56px 0 32px;font:14px "Helvetica Neue",Arial,sans-serif}
+.fl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px}
+footer a{color:#aab4c4;text-decoration:none;margin-right:22px}footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;font-size:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){nav{gap:16px}nav a{font-size:11px;letter-spacing:.06em}.logo{letter-spacing:.2em;font-size:15px}.hero{padding:90px 0}.hero:after{display:none}.btn.ghost{margin:12px 0 0}section{padding:68px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><i></i>RHOMBUS</a>
+<nav><a href="#about">About</a><a href="#companies">Companies</a><a href="#investments">Investments</a><a href="#news">Newsroom</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Investment &amp; Business Holding Company</p>
+<h1>Building businesses that move the future forward.</h1>
+<p class="lead">Rhombus is a parent company focused on business ownership, strategic investments, innovation and long-term growth.</p>
+<a class="btn" href="#about">Explore our group</a><a class="btn ghost" href="#contact">Get in touch</a>
+</div></div>
+
+<section id="about"><div class="wrap reveal">
+<p class="eyebrow">About Rhombus</p>
+<h2>Building businesses. Creating lasting value.</h2>
+<p class="intro">We invest in, establish, own and grow businesses. Our approach brings together capital, operational discipline and innovation to create sustainable enterprises that last.</p>
+<div class="grid g3">
+<div class="card"><span class="num">01</span><h3>Mission</h3><p>To build and back enterprises that create lasting economic and social value.</p></div>
+<div class="card"><span class="num">02</span><h3>Vision</h3><p>A trusted group of well-run businesses, each strong on its own and stronger together.</p></div>
+<div class="card"><span class="num">03</span><h3>Values</h3><p>Integrity, long-term thinking, accountability and a bias for building.</p></div>
+</div></div></section>
+
+<section id="approach" class="alt"><div class="wrap reveal">
+<p class="eyebrow">What we do</p>
+<h2>Our approach</h2>
+<div class="grid g2">
+<div class="card"><span class="num">01</span><h3>Investment</h3><p>Disciplined, long-horizon investments in businesses with sound fundamentals and clear paths to growth.</p></div>
+<div class="card"><span class="num">02</span><h3>Enterprise development</h3><p>Establishing new companies from the ground up, and supporting them with strategy, governance and shared resources.</p></div>
+</div></div></section>
+
+<section id="companies"><div class="wrap reveal">
+<p class="eyebrow">Our Companies</p>
+<h2>Companies in the group</h2>
+<p class="intro">Subsidiaries, associated businesses and investments will be listed here, each with its own profile and ownership relationship.</p>
+<div class="grid g3">
+<div class="card"><span class="num">PARENT</span><h3>Rhombus Holdings Limited</h3><p>The group parent: ownership, strategy, governance and capital allocation.</p></div>
+<div class="card" style="border-color:var(--gold)"><span class="num">ESTABLISHED</span><h3>PesaScore</h3><p>An AI-powered M-Pesa credit scoring platform for Kenya. Users upload their M-Pesa statement and receive a score out of 850 with a full five-factor report in under 60 seconds.</p><p style="margin-top:16px"><a href="https://pesascore.splashcity.store/" target="_blank" rel="noopener" style="color:var(--gold);font:600 13px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none">Visit PesaScore →</a></p></div>
+<div class="card"><span class="num">IN DEVELOPMENT</span><h3>Lipia Smart Limited</h3><p>Our first planned subsidiary. Details, website and ownership relationship will be published at launch.</p></div>
+<div class="card" style="border-style:dashed"><span class="num">FUTURE</span><h3>Next venture</h3><p>The directory is built to add each new company with its own profile, industry and website link.</p></div>
+</div>
+<p class="intro" style="margin-top:28px;font-size:15px">Each company profile will show its logo, description, industry, website and ownership relationship to Rhombus. Only information we are comfortable disclosing is published.</p>
+</div></section>
+
+<section id="investments" class="alt"><div class="wrap reveal">
+<p class="eyebrow">Investments</p>
+<h2>Areas of interest</h2>
+<p class="intro">We are open to conversations with founders, operators and partners whose ambitions match ours.</p>
+<div style="margin-top:28px">
+<span class="tag">Technology &amp; software</span><span class="tag">Financial services</span><span class="tag">Energy</span><span class="tag">Real estate</span><span class="tag">Consumer &amp; retail</span><span class="tag">Services</span>
+</div>
+<div class="grid g3">
+<div class="card"><h3>Strategic partnerships</h3><p>Collaborations that add capability, access or scale.</p></div>
+<div class="card"><h3>Acquisition opportunities</h3><p>Established businesses seeking a long-term owner.</p></div>
+<div class="card"><h3>Investment enquiries</h3><p>Share a proposal through the contact form below.</p></div>
+</div></div></section>
+
+<section id="news"><div class="wrap reveal">
+<p class="eyebrow">Newsroom</p>
+<h2>Announcements</h2>
+<div class="feat"><strong>No announcements yet.</strong>Company launches, partnerships and milestones will be published here.</div>
+</div></section>
+
+<section id="careers" class="alt"><div class="wrap reveal">
+<p class="eyebrow">Careers</p>
+<h2>Build with us</h2>
+<p class="intro">Rhombus is growing a group of businesses, and we are always interested in capable, driven people who want to build something lasting.</p>
+<div class="grid g3">
+<div class="card"><span class="num">01</span><h3>Ownership mindset</h3><p>We value people who take responsibility for outcomes and think like owners.</p></div>
+<div class="card"><span class="num">02</span><h3>Room to grow</h3><p>As new companies join the group, roles across the businesses will open up.</p></div>
+<div class="card"><span class="num">03</span><h3>Integrity first</h3><p>We hold ourselves to high standards in how we work and who we work with.</p></div>
+</div>
+<div class="feat"><strong>No open vacancies right now.</strong>Vacancies across the group will be listed here. To register your interest, send your CV and a short note through the contact form and choose "Careers".<br><br><a class="btn" href="#contact">Register your interest</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap reveal">
+<p class="eyebrow">Contact</p>
+<h2>Start a conversation</h2>
+<p class="intro">General, partnership, investment and careers enquiries are all welcome.</p>
+<div class="grid g2">
+<form id="f" novalidate>
+<div><label for="n">Name</label><input id="n" required></div>
+<div><label for="e">Email</label><input id="e" type="email" required></div>
+<div><label for="t">Enquiry type</label><select id="t"><option>General enquiry</option><option>Partnership</option><option>Investment proposal</option><option>Careers</option></select></div>
+<div><label for="m">Message</label><textarea id="m" rows="5" required></textarea></div>
+<button class="btn" type="submit">Send message</button>
+<div class="ok" id="ok">Thank you. Your message has been prepared; connect the form to your backend to deliver it.</div>
+</form>
+<div class="card"><h3>Official details</h3><p>Email: info@yourdomain.com<br>Location: Nairobi, Kenya<br>Phone: +254 000 000 000</p></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fl"><div><div style="color:#fff;letter-spacing:.3em;font-weight:600;margin-bottom:8px">RHOMBUS</div>Building businesses. Creating lasting value.</div>
+<div><a href="#about">About</a><a href="#companies">Companies</a><a href="#investments">Investments</a><a href="#careers">Careers</a><a href="#contact">Contact</a></div></div>
+<div class="copy" style="border:0;margin-top:20px;padding-top:0"><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Use</a><a href="#cookies">Cookie Notice</a> Registered company details will appear here once incorporation is complete.</div>
+<div class="copy">© 2026 Rhombus. All rights reserved.</div>
+</div></footer>
+
+<script>
+(function(){
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{threshold:.1});els.forEach(function(e){o.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+var f=ev.target;if(!f.n.value||!f.e.value||!f.m.value){alert('Please complete all fields.');return}
+document.getElementById('ok').style.display='block';f.reset()});
+})();
+</script>
+</body>
+</html>
