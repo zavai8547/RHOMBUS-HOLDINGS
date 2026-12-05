@@ -19,8 +19,10 @@ jobs:
           SERVER_HOST: ${{ secrets.SERVER_HOST }}
           SERVER_USER: ${{ secrets.SERVER_USER }}
         run: |
+          HOST=$(echo "$SERVER_HOST" | tr -d '[:space:]')
+          USER=$(echo "$SERVER_USER" | tr -d '[:space:]')
           mkdir -p ~/.ssh
           printf "%s\n" "$SSH_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -H "$SERVER_HOST" >> ~/.ssh/known_hosts
-          rsync -avzr --delete --exclude='.git*' --exclude='.github' -e "ssh -i ~/.ssh/deploy_key" ./ "$SERVER_USER@$SERVER_HOST:/var/www/rhombus/"
+          ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key "$USER@$HOST" "mkdir -p /var/www/rhombus"
+          rsync -avzr --delete --exclude='.git*' --exclude='.github' -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/deploy_key" ./ "$USER@$HOST:/var/www/rhombus/"
